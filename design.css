@@ -1,4 +1,9 @@
 body{
+    margin: auto;
     font-family: sans-serif;
+}
+
+p{
+    font-size: large;
 }
 
